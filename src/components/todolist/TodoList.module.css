@@ -1,0 +1,83 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.cardCompleted {
+  background-color: #d4edda; /* green */
+}
+
+.cardOverdue {
+  background-color: #ffcccc; /* red */
+}
+
+.cardDefault {
+  background-color: #f9f9f9; /* default */
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 1.1rem;
+  flex-wrap: wrap;
+}
+
+.bottomRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #555;
+  flex-wrap: wrap;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.editButton {
+  background-color: #007bff;
+}
+
+.completeButton {
+  background-color: #4CAF50;
+}
+
+.unmarkButton {
+  background-color: #f0ad4e;
+}
+
+.deleteButton {
+  background-color: #ff4d4d;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+
+/* Responsive adjustments */
+@media (min-width: 600px) {
+  .topRow,
+  .bottomRow,
+  .buttonGroup {
+    flex-wrap: nowrap;
+  }
+}
